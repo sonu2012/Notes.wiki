@@ -8,3 +8,5 @@ This is used to get all new changes from Local and move all new changes to Stage
 This is used to get all files that are present in Staged then Create a Commit ID for all files which are present in Staged.
 # Git Push
 It is Used to Push the Commit ID (It Basically Push the Code From Staged to Remote Location).
+# Git Pull
+Git Pull command is used to fetch all New commit which are not present in local machine from Remote location. 
